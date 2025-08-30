@@ -1,0 +1,17 @@
+# Jupyter Notebook files
+.ipynb_checkpoints
+*~.ipynb
+*.ipynb_checkpoints/
+.jupyter/
+.vscode/
+
+# Python cache files
+__pycache__/
+*.pyc
+
+# Data
+*.csv
+
+# OS generated files
+.DS_Store
+Thumbs.db
